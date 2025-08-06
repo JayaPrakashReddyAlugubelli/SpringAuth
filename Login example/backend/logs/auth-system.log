@@ -1,0 +1,1197 @@
+2025-08-06 16:52:31.867 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 16:52:31.931 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 13704 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 16:52:31.937 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 16:52:31.940 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 16:52:32.646 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 16:52:32.707 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 2 JPA repository interfaces.
+2025-08-06 16:52:33.204 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 16:52:33.212 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:52:33.216 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 16:52:33.216 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 16:52:33.271 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 16:52:33.273 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1284 ms
+2025-08-06 16:52:33.370 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 16:52:33.409 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 16:52:33.441 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 16:52:33.636 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 16:52:33.660 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 16:52:33.774 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bf8b77
+2025-08-06 16:52:33.775 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 16:52:33.816 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 16:52:35.252 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 16:52:35.349 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 16:52:36.170 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 16:52:36.802 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 16:52:37.661 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:52:37.703 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 16:52:37.721 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 6.178 seconds (process running for 6.813)
+2025-08-06 16:53:11.916 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 16:53:11.917 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 16:53:11.919 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 16:53:11.994 [http-nio-8080-exec-2] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 16:53:12.323 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 16:53:12.338 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 16:53:12.900 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 16:53:12.961 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 16:53:12.962 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Generated OTP: 459126
+2025-08-06 16:53:13.030 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T16:58:12.962132700
+2025-08-06 16:53:16.086 [http-nio-8080-exec-2] ERROR com.auth.system.service.AuthService - Login failed for username: ittechie - Error: Authentication failed
+2025-08-06 16:53:16.090 [http-nio-8080-exec-2] ERROR com.auth.system.controller.AuthController - Login failed for username ittechie: Authentication failed
+2025-08-06 16:54:38.455 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 16:54:38.462 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 16:54:38.493 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 16:54:55.523 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 16:54:55.562 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 6256 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 16:54:55.567 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 16:54:55.568 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 16:54:56.202 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 16:54:56.259 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 50 ms. Found 2 JPA repository interfaces.
+2025-08-06 16:54:56.750 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 16:54:56.757 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:54:56.759 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 16:54:56.760 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 16:54:56.802 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 16:54:56.804 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1204 ms
+2025-08-06 16:54:56.899 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 16:54:56.951 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 16:54:56.983 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 16:54:57.186 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 16:54:57.215 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 16:54:57.351 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bf8b77
+2025-08-06 16:54:57.352 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 16:54:57.396 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 16:54:58.607 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 16:54:58.705 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 16:54:59.690 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 16:55:00.437 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 16:55:01.964 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:55:02.025 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 16:55:02.039 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 6.735 seconds (process running for 7.34)
+2025-08-06 16:55:16.561 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 16:55:16.562 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 16:55:16.565 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 16:55:16.633 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 16:55:16.941 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 16:55:16.958 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 16:55:17.501 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 16:55:17.572 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 16:55:17.573 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 954759
+2025-08-06 16:55:17.648 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:00:17.573394400
+2025-08-06 16:55:20.641 [http-nio-8080-exec-1] ERROR com.auth.system.service.AuthService - Login failed for username: ittechie - Error: Authentication failed
+2025-08-06 16:55:20.646 [http-nio-8080-exec-1] ERROR com.auth.system.controller.AuthController - Login failed for username ittechie: Authentication failed
+2025-08-06 16:56:04.775 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 16:56:04.779 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 16:56:04.808 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 16:57:51.648 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 16:57:51.686 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 19432 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 16:57:51.692 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 16:57:51.693 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 16:57:52.166 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 16:57:52.210 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 37 ms. Found 2 JPA repository interfaces.
+2025-08-06 16:57:52.611 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 16:57:52.619 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:57:52.621 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 16:57:52.621 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 16:57:52.660 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 16:57:52.661 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 936 ms
+2025-08-06 16:57:52.756 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 16:57:52.796 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 16:57:52.820 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 16:57:52.978 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 16:57:53.001 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 16:57:53.116 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@628962e5
+2025-08-06 16:57:53.119 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 16:57:53.160 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 16:57:53.743 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 16:57:53.789 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 16:57:54.571 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 16:57:55.237 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 16:57:56.064 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 16:57:56.101 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 16:57:56.118 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 4.708 seconds (process running for 5.284)
+2025-08-06 16:58:16.683 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 16:58:16.684 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 16:58:16.687 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 16:58:16.756 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 16:58:17.048 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 16:58:17.059 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 16:58:17.557 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 16:58:17.602 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 16:58:17.602 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 690458
+2025-08-06 16:58:17.666 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:03:17.603132400
+2025-08-06 16:58:20.438 [http-nio-8080-exec-1] ERROR com.auth.system.service.AuthService - Login failed for username: ittechie - Error: Authentication failed
+2025-08-06 16:58:20.453 [http-nio-8080-exec-1] ERROR com.auth.system.controller.AuthController - Login failed for username ittechie: Authentication failed
+2025-08-06 17:00:51.873 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:00:51.878 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:00:51.895 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:03:04.031 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:03:04.064 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 29496 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:03:04.069 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:03:04.070 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:03:04.550 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:03:04.596 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 40 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:03:05.085 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:03:05.092 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:03:05.094 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:03:05.095 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:03:05.132 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:03:05.134 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1029 ms
+2025-08-06 17:03:05.222 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:03:05.263 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:03:05.287 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:03:05.547 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:03:05.582 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:03:05.713 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@628962e5
+2025-08-06 17:03:05.715 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:03:05.756 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:03:06.770 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:03:06.872 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:03:07.760 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:03:08.404 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:03:09.314 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:03:09.354 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:03:09.370 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 5.563 seconds (process running for 6.188)
+2025-08-06 17:03:29.524 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:03:29.524 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:03:29.527 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:03:29.631 [http-nio-8080-exec-2] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/register' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:03:29.925 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received registration request for username: otter
+2025-08-06 17:03:29.935 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting user registration for username: otter
+2025-08-06 17:03:30.324 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - User registered successfully: otter
+2025-08-06 17:03:30.341 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Registration successful for username: otter
+2025-08-06 17:03:47.234 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:03:47.236 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:03:47.585 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:03:47.614 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:03:47.616 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Generated OTP: 501188
+2025-08-06 17:03:47.627 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:08:47.617517400
+2025-08-06 17:03:50.349 [http-nio-8080-exec-3] ERROR com.auth.system.service.AuthService - Login failed for username: otter - Error: Authentication failed
+2025-08-06 17:03:50.363 [http-nio-8080-exec-3] ERROR com.auth.system.controller.AuthController - Login failed for username otter: Authentication failed
+2025-08-06 17:05:30.773 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:05:30.777 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:05:30.790 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:06:12.900 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:06:12.941 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 12968 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:06:12.946 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:06:12.947 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:06:13.405 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:06:13.453 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 41 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:06:13.870 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:06:13.879 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:06:13.881 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:06:13.881 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:06:13.918 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:06:13.920 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 943 ms
+2025-08-06 17:06:14.016 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:06:14.056 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:06:14.082 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:06:14.302 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:06:14.330 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:06:14.472 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a336377
+2025-08-06 17:06:14.473 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:06:14.512 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:06:15.149 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:06:15.226 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:06:16.225 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:06:16.966 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:06:17.838 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:06:17.893 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:06:17.916 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 5.239 seconds (process running for 5.753)
+2025-08-06 17:06:21.818 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:06:21.819 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:06:21.822 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 17:06:21.889 [http-nio-8080-exec-2] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:06:22.163 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received login request for username: test
+2025-08-06 17:06:22.176 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting login process for username: test
+2025-08-06 17:06:22.697 [http-nio-8080-exec-2] ERROR com.auth.system.service.AuthService - Login failed for username: test - Error: User not found with username: test
+2025-08-06 17:06:22.700 [http-nio-8080-exec-2] ERROR com.auth.system.controller.AuthController - Login failed for username test: User not found with username: test
+2025-08-06 17:12:11.053 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:12:11.058 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:12:11.071 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:12:19.671 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:12:19.712 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 6648 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:12:19.717 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:12:19.718 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:12:20.231 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:12:20.279 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:12:20.687 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:12:20.695 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:12:20.698 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:12:20.699 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:12:20.745 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:12:20.747 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 995 ms
+2025-08-06 17:12:20.848 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:12:20.886 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:12:20.916 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:12:21.087 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:12:21.108 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:12:21.236 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a122e68
+2025-08-06 17:12:21.237 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:12:21.278 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:12:21.914 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:12:21.970 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:12:22.420 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:12:22.722 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:12:23.054 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:12:23.068 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:12:23.073 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.605 seconds (process running for 4.114)
+2025-08-06 17:12:45.012 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:12:45.012 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:12:45.013 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:12:45.029 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:12:45.059 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.http.converter.HttpMessageNotReadableException: Required request body is missing: public org.springframework.http.ResponseEntity<com.auth.system.dto.ApiResponse<java.lang.String>> com.auth.system.controller.AuthController.login(com.auth.system.dto.LoginRequest)]
+2025-08-06 17:13:20.543 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:13:20.552 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:13:20.904 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:13:20.958 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:13:20.960 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Generated OTP: 863246
+2025-08-06 17:13:21.032 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:18:20.961027300
+2025-08-06 17:13:23.400 [http-nio-8080-exec-8] ERROR com.auth.system.service.AuthService - Login failed for username: otter - Error: Authentication failed
+2025-08-06 17:13:23.412 [http-nio-8080-exec-8] ERROR com.auth.system.controller.AuthController - Login failed for username otter: Authentication failed
+2025-08-06 17:25:47.061 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:25:47.063 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:25:47.068 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:25:55.287 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:25:55.335 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 4672 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:25:55.342 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:25:55.343 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:25:55.836 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:25:55.905 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 59 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:25:56.480 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:25:56.488 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:25:56.492 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:25:56.493 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:25:56.547 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:25:56.549 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1175 ms
+2025-08-06 17:25:56.665 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:25:56.710 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:25:56.749 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:25:56.931 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:25:56.957 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:25:57.082 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e06ec83
+2025-08-06 17:25:57.084 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:25:57.130 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:25:57.699 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:25:57.741 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:25:58.045 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:25:58.281 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:25:58.636 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:25:58.653 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:25:58.663 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.627 seconds (process running for 4.133)
+2025-08-06 17:26:47.769 [http-nio-8080-exec-2] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:26:47.770 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:26:47.772 [http-nio-8080-exec-2] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:26:47.856 [http-nio-8080-exec-2] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:26:48.113 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:26:48.121 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:26:48.552 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:26:48.573 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:26:48.602 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:26:48.603 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Generated OTP: 800763
+2025-08-06 17:26:48.668 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:31:48.603872900
+2025-08-06 17:26:48.669 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:26:48.669 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:26:48.669 [http-nio-8080-exec-2] DEBUG com.auth.system.service.EmailService - OTP code to send: 800763
+2025-08-06 17:26:48.670 [http-nio-8080-exec-2] DEBUG com.auth.system.service.EmailService - Email message prepared. Sending email...
+2025-08-06 17:26:51.876 [http-nio-8080-exec-2] ERROR com.auth.system.service.EmailService - Failed to send OTP email to otter.jayaprakash@gmail.com: Authentication failed
+2025-08-06 17:26:51.877 [http-nio-8080-exec-2] ERROR com.auth.system.service.EmailService - Email sending error details: 
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:317) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.MailSender.send(MailSender.java:42) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at com.auth.system.service.EmailService.sendOtpEmail(EmailService.java:29) ~[classes/:?]
+	at com.auth.system.service.OtpService.generateAndSendOtp(OtpService.java:67) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.1.jar:6.1.1]
+	at com.auth.system.service.OtpService$$SpringCGLIB$$0.generateAndSendOtp(<generated>) ~[classes/:?]
+	at com.auth.system.service.AuthService.login(AuthService.java:76) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.1.jar:6.1.1]
+	at com.auth.system.service.AuthService$$SpringCGLIB$$0.login(<generated>) ~[classes/:?]
+	at com.auth.system.controller.AuthController.login(AuthController.java:40) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at com.auth.system.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) [classes/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-76bcce6f3d6sm15388289b3a.14 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954) ~[jakarta.mail-2.0.2.jar:?]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865) ~[jakarta.mail-2.0.2.jar:?]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769) ~[jakarta.mail-2.0.2.jar:?]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-2.0.2.jar:?]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399) ~[spring-context-support-6.1.1.jar:6.1.1]
+	... 133 more
+2025-08-06 17:26:51.892 [http-nio-8080-exec-2] ERROR com.auth.system.service.OtpService - Failed to send OTP email to otter.jayaprakash@gmail.com: Failed to send OTP email: Authentication failed
+2025-08-06 17:26:51.894 [http-nio-8080-exec-2] ERROR com.auth.system.service.AuthService - Login failed for username: otter - Error: Failed to send OTP email: Authentication failed
+2025-08-06 17:26:51.901 [http-nio-8080-exec-2] ERROR com.auth.system.controller.AuthController - Login failed for username otter: Failed to send OTP email: Authentication failed
+2025-08-06 17:29:55.608 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:29:55.612 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:29:55.775 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:29:55.782 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:29:55.790 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:29:55.790 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 144690
+2025-08-06 17:29:55.815 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:34:55.791315200
+2025-08-06 17:29:55.816 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:29:55.816 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:29:55.818 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - OTP code to send: 144690
+2025-08-06 17:29:55.818 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - Email message prepared. Sending email...
+2025-08-06 17:29:58.520 [http-nio-8080-exec-1] ERROR com.auth.system.service.EmailService - Failed to send OTP email to jayaprakashreddy.ittechie@gmail.com: Authentication failed
+2025-08-06 17:29:58.522 [http-nio-8080-exec-1] ERROR com.auth.system.service.EmailService - Email sending error details: 
+org.springframework.mail.MailAuthenticationException: Authentication failed
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:402) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.send(JavaMailSenderImpl.java:317) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.MailSender.send(MailSender.java:42) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at com.auth.system.service.EmailService.sendOtpEmail(EmailService.java:29) ~[classes/:?]
+	at com.auth.system.service.OtpService.generateAndSendOtp(OtpService.java:67) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.1.jar:6.1.1]
+	at com.auth.system.service.OtpService$$SpringCGLIB$$0.generateAndSendOtp(<generated>) ~[classes/:?]
+	at com.auth.system.service.AuthService.login(AuthService.java:76) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:352) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:385) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$CglibMethodInvocation.proceed(CglibAopProxy.java:765) ~[spring-aop-6.1.1.jar:6.1.1]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:717) ~[spring-aop-6.1.1.jar:6.1.1]
+	at com.auth.system.service.AuthService$$SpringCGLIB$$0.login(<generated>) ~[classes/:?]
+	at com.auth.system.controller.AuthController.login(AuthController.java:40) ~[classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[?:?]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:254) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:182) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:917) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:829) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.1.1.jar:6.1.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.16.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) ~[tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:100) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at com.auth.system.security.JwtAuthenticationFilter.doFilterInternal(JwtAuthenticationFilter.java:41) [classes/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) [spring-security-web-6.2.0.jar:6.2.0]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:352) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:268) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-6.1.1.jar:6.1.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) [spring-web-6.1.1.jar:6.1.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-10.1.16.jar:10.1.16]
+	at java.base/java.lang.Thread.run(Thread.java:842) [?:?]
+Caused by: jakarta.mail.AuthenticationFailedException: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 41be03b00d2f7-b42890523basm940984a12.45 - gsmtp
+
+	at org.eclipse.angus.mail.smtp.SMTPTransport$Authenticator.authenticate(SMTPTransport.java:954) ~[jakarta.mail-2.0.2.jar:?]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.authenticate(SMTPTransport.java:865) ~[jakarta.mail-2.0.2.jar:?]
+	at org.eclipse.angus.mail.smtp.SMTPTransport.protocolConnect(SMTPTransport.java:769) ~[jakarta.mail-2.0.2.jar:?]
+	at jakarta.mail.Service.connect(Service.java:345) ~[jakarta.mail-2.0.2.jar:?]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.connectTransport(JavaMailSenderImpl.java:480) ~[spring-context-support-6.1.1.jar:6.1.1]
+	at org.springframework.mail.javamail.JavaMailSenderImpl.doSend(JavaMailSenderImpl.java:399) ~[spring-context-support-6.1.1.jar:6.1.1]
+	... 133 more
+2025-08-06 17:29:58.530 [http-nio-8080-exec-1] ERROR com.auth.system.service.OtpService - Failed to send OTP email to jayaprakashreddy.ittechie@gmail.com: Failed to send OTP email: Authentication failed
+2025-08-06 17:29:58.532 [http-nio-8080-exec-1] ERROR com.auth.system.service.AuthService - Login failed for username: ittechie - Error: Failed to send OTP email: Authentication failed
+2025-08-06 17:29:58.536 [http-nio-8080-exec-1] ERROR com.auth.system.controller.AuthController - Login failed for username ittechie: Failed to send OTP email: Authentication failed
+2025-08-06 17:40:28.546 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:40:28.548 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:40:28.553 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:40:36.177 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:40:36.221 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 2872 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:40:36.226 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:40:36.229 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:40:36.694 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:40:36.741 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:40:37.147 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:40:37.155 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:40:37.157 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:40:37.158 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:40:37.202 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:40:37.204 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 939 ms
+2025-08-06 17:40:37.308 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:40:37.351 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:40:37.379 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:40:37.548 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:40:37.567 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:40:37.686 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bf8b77
+2025-08-06 17:40:37.688 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:40:37.732 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:40:38.295 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:40:38.329 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:40:38.618 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:40:38.844 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:40:39.148 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:40:39.166 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:40:39.171 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.191 seconds (process running for 3.698)
+2025-08-06 17:40:49.564 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:40:49.564 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:40:49.565 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:40:49.590 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:40:49.716 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:40:49.721 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:40:49.978 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:40:49.988 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:40:50.007 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:40:50.008 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 136427
+2025-08-06 17:40:50.042 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:45:50.008880900
+2025-08-06 17:40:50.042 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:40:50.043 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:40:50.043 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - OTP code to send: 136427
+2025-08-06 17:40:50.043 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 136427 === EMAIL: jayaprakashreddy.ittechie@gmail.com ===
+2025-08-06 17:40:50.043 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:40:50.043 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - OTP sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:40:50.044 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: ittechie
+2025-08-06 17:40:50.052 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Login successful for username: ittechie
+2025-08-06 17:41:17.190 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: ittechie
+2025-08-06 17:41:17.192 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: ittechie
+2025-08-06 17:41:17.192 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Verifying OTP for username: ittechie
+2025-08-06 17:41:17.229 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP verification successful for username: ittechie
+2025-08-06 17:41:17.321 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: ittechie
+2025-08-06 17:41:17.350 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: ittechie
+2025-08-06 17:41:36.190 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:41:36.191 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:41:36.359 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:41:36.364 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:41:36.367 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:41:36.368 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Generated OTP: 910448
+2025-08-06 17:41:36.371 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:46:36.368099300
+2025-08-06 17:41:36.371 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:41:36.372 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:41:36.373 [http-nio-8080-exec-3] DEBUG com.auth.system.service.EmailService - OTP code to send: 910448
+2025-08-06 17:41:36.373 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 910448 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 17:41:36.373 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:41:36.374 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:41:36.374 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 17:41:36.378 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 17:41:45.358 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 17:41:45.360 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 17:41:45.361 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 17:41:45.383 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 17:41:45.396 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 17:41:45.407 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 17:42:56.568 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:42:56.570 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:42:56.742 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:42:56.748 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:42:56.753 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:42:56.753 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Generated OTP: 246838
+2025-08-06 17:42:56.757 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:47:56.753117
+2025-08-06 17:42:56.757 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:42:56.758 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:42:56.758 [http-nio-8080-exec-2] DEBUG com.auth.system.service.EmailService - OTP code to send: 246838
+2025-08-06 17:42:56.758 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 246838 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 17:42:56.759 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:42:56.759 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:42:56.760 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 17:42:56.765 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 17:43:06.037 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 17:43:06.039 [http-nio-8080-exec-5] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 17:43:06.039 [http-nio-8080-exec-5] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 17:43:06.054 [http-nio-8080-exec-5] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 17:43:06.064 [http-nio-8080-exec-5] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 17:43:06.072 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 17:44:18.344 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:44:18.345 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:44:18.488 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:44:18.494 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:44:18.507 [http-nio-8080-exec-6] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:44:18.508 [http-nio-8080-exec-6] DEBUG com.auth.system.service.OtpService - Generated OTP: 430863
+2025-08-06 17:44:18.515 [http-nio-8080-exec-6] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:49:18.509477
+2025-08-06 17:44:18.516 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:44:18.516 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:44:18.517 [http-nio-8080-exec-6] DEBUG com.auth.system.service.EmailService - OTP code to send: 430863
+2025-08-06 17:44:18.518 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 430863 === EMAIL: jayaprakashreddy.ittechie@gmail.com ===
+2025-08-06 17:44:18.519 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:44:18.521 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - OTP sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:44:18.524 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: ittechie
+2025-08-06 17:44:18.530 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Login successful for username: ittechie
+2025-08-06 17:44:28.404 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: ittechie
+2025-08-06 17:44:28.406 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: ittechie
+2025-08-06 17:44:28.406 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - Verifying OTP for username: ittechie
+2025-08-06 17:44:28.421 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - OTP verification successful for username: ittechie
+2025-08-06 17:44:28.426 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: ittechie
+2025-08-06 17:44:28.433 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: ittechie
+2025-08-06 17:47:48.462 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Received registration request for username: Janakiram
+2025-08-06 17:47:48.464 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Starting user registration for username: Janakiram
+2025-08-06 17:47:48.640 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - User registered successfully: Janakiram
+2025-08-06 17:47:48.646 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Registration successful for username: Janakiram
+2025-08-06 17:48:03.699 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Received login request for username: Janakiram
+2025-08-06 17:48:03.700 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - Starting login process for username: Janakiram
+2025-08-06 17:48:03.829 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: Janakiram
+2025-08-06 17:48:03.839 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - Found user: Janakiram (ID: 3) with email: janakiramreddy.ade@gmail.com
+2025-08-06 17:48:03.854 [http-nio-8080-exec-9] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 3
+2025-08-06 17:48:03.856 [http-nio-8080-exec-9] DEBUG com.auth.system.service.OtpService - Generated OTP: 909359
+2025-08-06 17:48:03.866 [http-nio-8080-exec-9] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 3 with expiry: 2025-08-06T17:53:03.856933200
+2025-08-06 17:48:03.866 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: janakiramreddy.ade@gmail.com
+2025-08-06 17:48:03.867 [http-nio-8080-exec-9] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: janakiramreddy.ade@gmail.com
+2025-08-06 17:48:03.867 [http-nio-8080-exec-9] DEBUG com.auth.system.service.EmailService - OTP code to send: 909359
+2025-08-06 17:48:03.868 [http-nio-8080-exec-9] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 909359 === EMAIL: janakiramreddy.ade@gmail.com ===
+2025-08-06 17:48:03.869 [http-nio-8080-exec-9] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: janakiramreddy.ade@gmail.com
+2025-08-06 17:48:03.869 [http-nio-8080-exec-9] INFO  com.auth.system.service.OtpService - OTP sent via email to: janakiramreddy.ade@gmail.com
+2025-08-06 17:48:03.871 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: Janakiram
+2025-08-06 17:48:03.879 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Login successful for username: Janakiram
+2025-08-06 17:48:12.485 [http-nio-8080-exec-10] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: Janakiram
+2025-08-06 17:48:12.488 [http-nio-8080-exec-10] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: Janakiram
+2025-08-06 17:48:12.490 [http-nio-8080-exec-10] INFO  com.auth.system.service.OtpService - Verifying OTP for username: Janakiram
+2025-08-06 17:48:12.502 [http-nio-8080-exec-10] INFO  com.auth.system.service.OtpService - OTP verification successful for username: Janakiram
+2025-08-06 17:48:12.511 [http-nio-8080-exec-10] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: Janakiram
+2025-08-06 17:48:12.518 [http-nio-8080-exec-10] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: Janakiram
+2025-08-06 17:51:09.518 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:51:09.520 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:51:09.542 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:51:20.311 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:51:20.374 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 30904 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:51:20.384 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:51:20.387 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:51:20.986 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:51:21.036 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 42 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:51:21.522 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:51:21.531 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:51:21.533 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:51:21.534 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:51:21.590 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:51:21.591 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1162 ms
+2025-08-06 17:51:21.694 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:51:21.736 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:51:21.765 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:51:21.940 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:51:21.964 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:51:22.091 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e06ec83
+2025-08-06 17:51:22.093 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:51:22.135 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:51:22.749 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:51:22.794 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:51:23.082 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:51:23.335 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:51:23.688 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:51:23.704 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:51:23.711 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.641 seconds (process running for 4.317)
+2025-08-06 17:51:34.815 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:51:34.815 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:51:34.817 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:51:34.908 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:51:35.210 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:51:35.220 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:51:35.745 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:51:35.786 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:51:35.832 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:51:35.833 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 638245
+2025-08-06 17:51:35.912 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T17:56:35.833386
+2025-08-06 17:51:35.913 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:51:35.914 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:51:35.915 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - OTP code to send: 638245
+2025-08-06 17:51:35.915 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 638245 === EMAIL: jayaprakashreddy.ittechie@gmail.com ===
+2025-08-06 17:51:35.915 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:51:35.915 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - OTP sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:51:35.915 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: ittechie
+2025-08-06 17:51:35.921 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Login successful for username: ittechie
+2025-08-06 17:51:48.568 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: ittechie
+2025-08-06 17:51:48.569 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: ittechie
+2025-08-06 17:51:48.571 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Verifying OTP for username: ittechie
+2025-08-06 17:51:48.606 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - OTP verification successful for username: ittechie
+2025-08-06 17:51:48.668 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: ittechie
+2025-08-06 17:51:48.686 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: ittechie
+2025-08-06 17:52:11.665 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:52:11.668 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:52:11.845 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:52:11.850 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:52:11.855 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:52:11.856 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Generated OTP: 677497
+2025-08-06 17:52:11.866 [http-nio-8080-exec-8] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:57:11.858242200
+2025-08-06 17:52:11.868 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:52:11.868 [http-nio-8080-exec-8] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:52:11.868 [http-nio-8080-exec-8] DEBUG com.auth.system.service.EmailService - OTP code to send: 677497
+2025-08-06 17:52:11.868 [http-nio-8080-exec-8] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 677497 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 17:52:11.869 [http-nio-8080-exec-8] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:52:11.869 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:52:11.870 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 17:52:11.879 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 17:52:23.869 [http-nio-8080-exec-10] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 17:52:23.876 [http-nio-8080-exec-10] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 17:52:23.878 [http-nio-8080-exec-10] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 17:52:23.899 [http-nio-8080-exec-10] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 17:52:23.909 [http-nio-8080-exec-10] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 17:52:23.917 [http-nio-8080-exec-10] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 17:54:02.258 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:54:02.260 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:54:02.266 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:54:09.267 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:54:09.315 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 19448 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:54:09.320 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:54:09.321 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:54:09.822 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:54:09.871 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:54:10.318 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:54:10.328 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:54:10.331 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:54:10.332 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:54:10.381 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:54:10.382 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1023 ms
+2025-08-06 17:54:10.482 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:54:10.530 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:54:10.553 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:54:10.713 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:54:10.736 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:54:10.866 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e06ec83
+2025-08-06 17:54:10.867 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:54:10.922 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:54:11.526 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:54:11.571 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:54:11.879 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:54:12.131 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:54:12.449 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:54:12.471 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:54:12.479 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.455 seconds (process running for 4.092)
+2025-08-06 17:54:27.603 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:54:27.604 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:54:27.607 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-08-06 17:54:27.665 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:54:27.949 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:54:27.961 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:54:28.372 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:54:28.389 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:54:28.416 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:54:28.416 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 109201
+2025-08-06 17:54:28.483 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 2 with expiry: 2025-08-06T17:59:28.417564500
+2025-08-06 17:54:28.484 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:54:28.484 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:54:28.485 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - OTP code to send: 109201
+2025-08-06 17:54:28.486 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 109201 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 17:54:28.486 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:54:28.486 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:54:28.487 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 17:54:28.507 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 17:54:41.830 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 17:54:41.833 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 17:54:41.833 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 17:54:41.855 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 17:54:41.884 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 17:54:41.896 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 17:55:08.199 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:55:08.203 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:55:08.287 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:55:08.289 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:55:08.293 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:55:08.293 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Generated OTP: 524173
+2025-08-06 17:55:08.295 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Saved OTP to database for user ID: 1 with expiry: 2025-08-06T18:00:08.293037100
+2025-08-06 17:55:08.295 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:55:08.296 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:55:08.296 [http-nio-8080-exec-3] DEBUG com.auth.system.service.EmailService - OTP code to send: 524173
+2025-08-06 17:55:08.296 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 524173 === EMAIL: jayaprakashreddy.ittechie@gmail.com ===
+2025-08-06 17:55:08.296 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:55:08.296 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - OTP sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:55:08.297 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: ittechie
+2025-08-06 17:55:08.303 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Login successful for username: ittechie
+2025-08-06 17:55:18.606 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: ittechie
+2025-08-06 17:55:18.607 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: ittechie
+2025-08-06 17:55:18.608 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Verifying OTP for username: ittechie
+2025-08-06 17:55:18.618 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - OTP verification successful for username: ittechie
+2025-08-06 17:55:18.624 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: ittechie
+2025-08-06 17:55:18.630 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: ittechie
+2025-08-06 17:56:13.110 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:56:13.112 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 17:56:13.121 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 17:58:53.648 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 17:58:53.697 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 30428 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 17:58:53.703 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 17:58:53.705 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 17:58:54.192 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 17:58:54.241 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 43 ms. Found 2 JPA repository interfaces.
+2025-08-06 17:58:54.685 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 17:58:54.693 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:58:54.696 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 17:58:54.696 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 17:58:54.744 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 17:58:54.746 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1003 ms
+2025-08-06 17:58:54.855 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 17:58:54.899 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 17:58:54.933 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 17:58:55.114 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 17:58:55.135 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 17:58:55.252 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@e06ec83
+2025-08-06 17:58:55.253 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 17:58:55.295 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 17:58:55.915 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 17:58:55.962 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 17:58:56.457 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 17:58:56.812 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 17:58:57.151 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 17:58:57.164 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 17:58:57.171 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.732 seconds (process running for 4.278)
+2025-08-06 17:59:19.142 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 17:59:19.142 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 17:59:19.144 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-08-06 17:59:19.262 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 17:59:19.484 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Received login request for username: ittechie
+2025-08-06 17:59:19.492 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Starting login process for username: ittechie
+2025-08-06 17:59:19.969 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: ittechie
+2025-08-06 17:59:19.996 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Found user: ittechie (ID: 1) with email: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:59:20.040 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 1
+2025-08-06 17:59:20.041 [http-nio-8080-exec-1] DEBUG com.auth.system.service.OtpService - Generated OTP: 822909
+2025-08-06 17:59:20.165 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 18, User ID: 1, OTP: 822909, Expiry: 2025-08-06T18:04:20.042966400
+2025-08-06 17:59:20.166 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 17:59:20.181 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - OTP ID: 18, User ID: 1, OTP Code: 822909, Expiry: 2025-08-06T18:04:20.042966400
+2025-08-06 17:59:20.182 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 17:59:20.182 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:59:20.182 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:59:20.182 [http-nio-8080-exec-1] DEBUG com.auth.system.service.EmailService - OTP code to send: 822909
+2025-08-06 17:59:20.184 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 822909 === EMAIL: jayaprakashreddy.ittechie@gmail.com ===
+2025-08-06 17:59:20.184 [http-nio-8080-exec-1] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:59:20.184 [http-nio-8080-exec-1] INFO  com.auth.system.service.OtpService - OTP sent via email to: jayaprakashreddy.ittechie@gmail.com
+2025-08-06 17:59:20.185 [http-nio-8080-exec-1] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: ittechie
+2025-08-06 17:59:20.196 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Login successful for username: ittechie
+2025-08-06 17:59:28.311 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: ittechie
+2025-08-06 17:59:28.313 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: ittechie
+2025-08-06 17:59:28.313 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Verifying OTP for username: ittechie
+2025-08-06 17:59:28.339 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP verification successful for username: ittechie
+2025-08-06 17:59:28.371 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: ittechie
+2025-08-06 17:59:28.380 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: ittechie
+2025-08-06 17:59:44.967 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 17:59:44.969 [http-nio-8080-exec-7] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 17:59:45.058 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 17:59:45.061 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 17:59:45.063 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 17:59:45.064 [http-nio-8080-exec-7] DEBUG com.auth.system.service.OtpService - Generated OTP: 685283
+2025-08-06 17:59:45.067 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 19, User ID: 2, OTP: 685283, Expiry: 2025-08-06T18:04:45.064105
+2025-08-06 17:59:45.068 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 17:59:45.071 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - OTP ID: 19, User ID: 2, OTP Code: 685283, Expiry: 2025-08-06T18:04:45.064105
+2025-08-06 17:59:45.071 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] DEBUG com.auth.system.service.EmailService - OTP code to send: 685283
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 685283 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:59:45.072 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 17:59:45.073 [http-nio-8080-exec-7] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 17:59:45.076 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 17:59:56.662 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 17:59:56.664 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 17:59:56.665 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 17:59:56.674 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 17:59:56.679 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 17:59:56.687 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 18:01:16.544 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 18:01:16.546 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 18:01:16.554 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 20:18:13.244 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 20:18:13.291 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 32968 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 20:18:13.297 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 20:18:13.299 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 20:18:13.793 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 20:18:13.838 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 39 ms. Found 2 JPA repository interfaces.
+2025-08-06 20:18:14.262 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 20:18:14.270 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 20:18:14.274 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 20:18:14.275 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 20:18:14.334 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 20:18:14.336 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1004 ms
+2025-08-06 20:18:14.449 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 20:18:14.525 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 20:18:14.571 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 20:18:14.788 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 20:18:14.816 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 20:18:14.938 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@628962e5
+2025-08-06 20:18:14.940 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 20:18:14.990 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 20:18:15.688 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 20:18:15.729 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 20:18:16.043 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 20:18:16.275 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 20:18:16.581 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 20:18:16.603 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 20:18:16.607 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.586 seconds (process running for 4.154)
+2025-08-06 20:18:19.809 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 20:18:19.809 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 20:18:19.811 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 20:18:19.860 [http-nio-8080-exec-2] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/login' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 20:18:20.090 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 20:18:20.096 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 20:18:20.350 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 20:18:20.361 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 20:18:20.375 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 20:18:20.375 [http-nio-8080-exec-2] DEBUG com.auth.system.service.OtpService - Generated OTP: 408919
+2025-08-06 20:18:20.412 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 20, User ID: 2, OTP: 408919, Expiry: 2025-08-06T20:23:20.376806800
+2025-08-06 20:18:20.412 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 20:18:20.420 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP ID: 20, User ID: 2, OTP Code: 408919, Expiry: 2025-08-06T20:23:20.376806800
+2025-08-06 20:18:20.420 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 20:18:20.421 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:20.421 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:20.421 [http-nio-8080-exec-2] DEBUG com.auth.system.service.EmailService - OTP code to send: 408919
+2025-08-06 20:18:20.421 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 408919 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 20:18:20.422 [http-nio-8080-exec-2] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:20.422 [http-nio-8080-exec-2] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:20.422 [http-nio-8080-exec-2] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 20:18:20.428 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 20:18:32.005 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 20:18:32.009 [http-nio-8080-exec-5] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 20:18:32.011 [http-nio-8080-exec-5] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 20:18:32.030 [http-nio-8080-exec-5] WARN  com.auth.system.service.OtpService - OTP verification failed for username: otter - Invalid or expired OTP
+2025-08-06 20:18:32.031 [http-nio-8080-exec-5] WARN  com.auth.system.service.AuthService - OTP verification failed for username: otter - Invalid or expired OTP
+2025-08-06 20:18:32.037 [http-nio-8080-exec-5] ERROR com.auth.system.controller.AuthController - OTP verification failed for username otter: Invalid or expired OTP
+2025-08-06 20:18:36.783 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - Received OTP resend request for username: otter
+2025-08-06 20:18:36.784 [http-nio-8080-exec-7] INFO  com.auth.system.service.AuthService - Starting OTP resend for username: otter
+2025-08-06 20:18:36.795 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 20:18:36.803 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 20:18:36.809 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 20:18:36.810 [http-nio-8080-exec-7] DEBUG com.auth.system.service.OtpService - Generated OTP: 479358
+2025-08-06 20:18:36.815 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 21, User ID: 2, OTP: 479358, Expiry: 2025-08-06T20:23:36.810496400
+2025-08-06 20:18:36.815 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 20:18:36.819 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - OTP ID: 21, User ID: 2, OTP Code: 479358, Expiry: 2025-08-06T20:23:36.810496400
+2025-08-06 20:18:36.819 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 20:18:36.819 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:36.819 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:36.821 [http-nio-8080-exec-7] DEBUG com.auth.system.service.EmailService - OTP code to send: 479358
+2025-08-06 20:18:36.821 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 479358 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 20:18:36.821 [http-nio-8080-exec-7] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:36.821 [http-nio-8080-exec-7] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:18:36.822 [http-nio-8080-exec-7] INFO  com.auth.system.service.AuthService - OTP resend successful for username: otter
+2025-08-06 20:18:36.825 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - OTP resend successful for username: otter
+2025-08-06 20:18:50.738 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 20:18:50.741 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 20:18:50.742 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 20:18:50.773 [http-nio-8080-exec-8] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 20:18:50.850 [http-nio-8080-exec-8] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 20:18:50.876 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 20:21:31.898 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 20:21:31.899 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 20:21:31.905 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-08-06 20:27:25.099 [background-preinit] INFO  org.hibernate.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2025-08-06 20:27:25.136 [main] INFO  com.auth.system.AuthSystemApplication - Starting AuthSystemApplication using Java 17.0.12 with PID 29980 (C:\Users\jayap_atxgchn\Downloads\Login example\backend\target\classes started by Jay in C:\Users\jayap_atxgchn\Downloads\Login example\backend)
+2025-08-06 20:27:25.140 [main] DEBUG com.auth.system.AuthSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2025-08-06 20:27:25.142 [main] INFO  com.auth.system.AuthSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2025-08-06 20:27:25.631 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-06 20:27:25.687 [main] INFO  org.springframework.data.repository.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 44 ms. Found 2 JPA repository interfaces.
+2025-08-06 20:27:26.070 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-08-06 20:27:26.077 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-08-06 20:27:26.086 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-08-06 20:27:26.087 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.16]
+2025-08-06 20:27:26.134 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-08-06 20:27:26.136 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 957 ms
+2025-08-06 20:27:26.240 [main] INFO  org.hibernate.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-06 20:27:26.283 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2025-08-06 20:27:26.314 [main] INFO  org.hibernate.cache.internal.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-08-06 20:27:26.498 [main] INFO  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-06 20:27:26.523 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-08-06 20:27:26.663 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@370a8b6e
+2025-08-06 20:27:26.665 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-08-06 20:27:26.714 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-06 20:27:27.500 [main] INFO  org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-06 20:27:27.562 [main] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 20:27:27.954 [main] INFO  org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-06 20:27:28.251 [main] WARN  org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-06 20:27:28.632 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-08-06 20:27:28.652 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path ''
+2025-08-06 20:27:28.662 [main] INFO  com.auth.system.AuthSystemApplication - Started AuthSystemApplication in 3.767 seconds (process running for 4.309)
+2025-08-06 20:27:32.421 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-06 20:27:32.422 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-08-06 20:27:32.424 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-08-06 20:27:32.470 [http-nio-8080-exec-1] WARN  org.springframework.web.servlet.handler.HandlerMappingIntrospector - Cache miss for REQUEST dispatch to '/api/auth/check-username/ittechie' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+2025-08-06 20:27:32.542 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Checking username availability for: ittechie
+2025-08-06 20:27:32.543 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - Checking if user exists: ittechie
+2025-08-06 20:27:32.679 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - User ittechie exists: true
+2025-08-06 20:27:53.179 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Received login request for username: otter
+2025-08-06 20:27:53.194 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Starting login process for username: otter
+2025-08-06 20:27:53.517 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: otter
+2025-08-06 20:27:53.531 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Found user: otter (ID: 2) with email: otter.jayaprakash@gmail.com
+2025-08-06 20:27:53.574 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 2
+2025-08-06 20:27:53.576 [http-nio-8080-exec-3] DEBUG com.auth.system.service.OtpService - Generated OTP: 853431
+2025-08-06 20:27:53.656 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 22, User ID: 2, OTP: 853431, Expiry: 2025-08-06T20:32:53.576026300
+2025-08-06 20:27:53.657 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 20:27:53.665 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - OTP ID: 22, User ID: 2, OTP Code: 853431, Expiry: 2025-08-06T20:32:53.576026300
+2025-08-06 20:27:53.665 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 20:27:53.667 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:27:53.667 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: otter.jayaprakash@gmail.com
+2025-08-06 20:27:53.667 [http-nio-8080-exec-3] DEBUG com.auth.system.service.EmailService - OTP code to send: 853431
+2025-08-06 20:27:53.667 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 853431 === EMAIL: otter.jayaprakash@gmail.com ===
+2025-08-06 20:27:53.667 [http-nio-8080-exec-3] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:27:53.669 [http-nio-8080-exec-3] INFO  com.auth.system.service.OtpService - OTP sent via email to: otter.jayaprakash@gmail.com
+2025-08-06 20:27:53.669 [http-nio-8080-exec-3] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: otter
+2025-08-06 20:27:53.676 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Login successful for username: otter
+2025-08-06 20:28:09.154 [http-nio-8080-exec-4] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: otter
+2025-08-06 20:28:09.157 [http-nio-8080-exec-4] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: otter
+2025-08-06 20:28:09.157 [http-nio-8080-exec-4] INFO  com.auth.system.service.OtpService - Verifying OTP for username: otter
+2025-08-06 20:28:09.191 [http-nio-8080-exec-4] INFO  com.auth.system.service.OtpService - OTP verification successful for username: otter
+2025-08-06 20:28:09.237 [http-nio-8080-exec-4] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: otter
+2025-08-06 20:28:09.253 [http-nio-8080-exec-4] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: otter
+2025-08-06 20:28:20.415 [http-nio-8080-exec-8] INFO  com.auth.system.controller.AuthController - Checking username availability for: ittechie
+2025-08-06 20:28:20.415 [http-nio-8080-exec-8] DEBUG com.auth.system.service.AuthService - Checking if user exists: ittechie
+2025-08-06 20:28:20.420 [http-nio-8080-exec-8] DEBUG com.auth.system.service.AuthService - User ittechie exists: true
+2025-08-06 20:28:29.063 [http-nio-8080-exec-2] INFO  com.auth.system.controller.AuthController - Checking username availability for: otter
+2025-08-06 20:28:29.063 [http-nio-8080-exec-2] DEBUG com.auth.system.service.AuthService - Checking if user exists: otter
+2025-08-06 20:28:29.069 [http-nio-8080-exec-2] DEBUG com.auth.system.service.AuthService - User otter exists: true
+2025-08-06 20:28:33.224 [http-nio-8080-exec-10] INFO  com.auth.system.controller.AuthController - Checking username availability for: test
+2025-08-06 20:28:33.224 [http-nio-8080-exec-10] DEBUG com.auth.system.service.AuthService - Checking if user exists: test
+2025-08-06 20:28:33.238 [http-nio-8080-exec-10] DEBUG com.auth.system.service.AuthService - User test exists: false
+2025-08-06 20:28:41.867 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Checking username availability for: otter
+2025-08-06 20:28:41.868 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - Checking if user exists: otter
+2025-08-06 20:28:41.872 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - User otter exists: true
+2025-08-06 20:28:47.786 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Checking username availability for: test
+2025-08-06 20:28:47.786 [http-nio-8080-exec-3] DEBUG com.auth.system.service.AuthService - Checking if user exists: test
+2025-08-06 20:28:47.793 [http-nio-8080-exec-3] DEBUG com.auth.system.service.AuthService - User test exists: false
+2025-08-06 20:28:55.651 [http-nio-8080-exec-4] INFO  com.auth.system.controller.AuthController - Checking username availability for: Sha
+2025-08-06 20:28:55.652 [http-nio-8080-exec-4] DEBUG com.auth.system.service.AuthService - Checking if user exists: Sha
+2025-08-06 20:28:55.655 [http-nio-8080-exec-4] DEBUG com.auth.system.service.AuthService - User Sha exists: false
+2025-08-06 20:28:56.768 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Checking username availability for: Shash
+2025-08-06 20:28:56.768 [http-nio-8080-exec-9] DEBUG com.auth.system.service.AuthService - Checking if user exists: Shash
+2025-08-06 20:28:56.776 [http-nio-8080-exec-9] DEBUG com.auth.system.service.AuthService - User Shash exists: false
+2025-08-06 20:28:57.519 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - Checking username availability for: Shashi
+2025-08-06 20:28:57.520 [http-nio-8080-exec-7] DEBUG com.auth.system.service.AuthService - Checking if user exists: Shashi
+2025-08-06 20:28:57.538 [http-nio-8080-exec-7] DEBUG com.auth.system.service.AuthService - User Shashi exists: false
+2025-08-06 20:29:04.689 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Checking username availability for: test
+2025-08-06 20:29:04.690 [http-nio-8080-exec-6] DEBUG com.auth.system.service.AuthService - Checking if user exists: test
+2025-08-06 20:29:04.700 [http-nio-8080-exec-6] DEBUG com.auth.system.service.AuthService - User test exists: false
+2025-08-06 20:29:09.199 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - Checking username availability for: ittechie
+2025-08-06 20:29:09.201 [http-nio-8080-exec-5] DEBUG com.auth.system.service.AuthService - Checking if user exists: ittechie
+2025-08-06 20:29:09.208 [http-nio-8080-exec-5] DEBUG com.auth.system.service.AuthService - User ittechie exists: true
+2025-08-06 20:29:15.320 [http-nio-8080-exec-1] INFO  com.auth.system.controller.AuthController - Checking username availability for: shash
+2025-08-06 20:29:15.321 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - Checking if user exists: shash
+2025-08-06 20:29:15.338 [http-nio-8080-exec-1] DEBUG com.auth.system.service.AuthService - User shash exists: false
+2025-08-06 20:29:15.972 [http-nio-8080-exec-3] INFO  com.auth.system.controller.AuthController - Checking username availability for: shashi
+2025-08-06 20:29:15.973 [http-nio-8080-exec-3] DEBUG com.auth.system.service.AuthService - Checking if user exists: shashi
+2025-08-06 20:29:15.979 [http-nio-8080-exec-3] DEBUG com.auth.system.service.AuthService - User shashi exists: false
+2025-08-06 20:30:15.984 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Received registration request for username: shashi
+2025-08-06 20:30:15.985 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - Starting user registration for username: shashi
+2025-08-06 20:30:16.192 [http-nio-8080-exec-9] INFO  com.auth.system.service.AuthService - User registered successfully: shashi
+2025-08-06 20:30:16.196 [http-nio-8080-exec-9] INFO  com.auth.system.controller.AuthController - Registration successful for username: shashi
+2025-08-06 20:30:28.533 [http-nio-8080-exec-7] INFO  com.auth.system.controller.AuthController - Received login request for username: shashi
+2025-08-06 20:30:28.534 [http-nio-8080-exec-7] INFO  com.auth.system.service.AuthService - Starting login process for username: shashi
+2025-08-06 20:30:28.704 [http-nio-8080-exec-7] ERROR com.auth.system.service.AuthService - Login failed for username: shashi - Error: Bad credentials
+2025-08-06 20:30:28.711 [http-nio-8080-exec-7] ERROR com.auth.system.controller.AuthController - Login failed for username shashi: Bad credentials
+2025-08-06 20:30:38.030 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Received login request for username: shashi
+2025-08-06 20:30:38.031 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Starting login process for username: shashi
+2025-08-06 20:30:38.227 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Generating and sending OTP for username: shashi
+2025-08-06 20:30:38.234 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Found user: shashi (ID: 4) with email: shashi.connect.1993@gmail.com
+2025-08-06 20:30:38.246 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Deleted existing OTP for user ID: 4
+2025-08-06 20:30:38.247 [http-nio-8080-exec-6] DEBUG com.auth.system.service.OtpService - Generated OTP: 315489
+2025-08-06 20:30:38.262 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Saved OTP to database - ID: 23, User ID: 4, OTP: 315489, Expiry: 2025-08-06T20:35:38.248933600
+2025-08-06 20:30:38.264 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - === DEBUG: All OTPs in Database ===
+2025-08-06 20:30:38.278 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - OTP ID: 23, User ID: 4, OTP Code: 315489, Expiry: 2025-08-06T20:35:38.248933600
+2025-08-06 20:30:38.280 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - === END DEBUG ===
+2025-08-06 20:30:38.281 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - Attempting to send OTP via email to: shashi.connect.1993@gmail.com
+2025-08-06 20:30:38.282 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - Starting to send OTP email to: shashi.connect.1993@gmail.com
+2025-08-06 20:30:38.283 [http-nio-8080-exec-6] DEBUG com.auth.system.service.EmailService - OTP code to send: 315489
+2025-08-06 20:30:38.283 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - === OTP FOR TESTING === OTP: 315489 === EMAIL: shashi.connect.1993@gmail.com ===
+2025-08-06 20:30:38.284 [http-nio-8080-exec-6] INFO  com.auth.system.service.EmailService - In production, this OTP would be sent via email to: shashi.connect.1993@gmail.com
+2025-08-06 20:30:38.284 [http-nio-8080-exec-6] INFO  com.auth.system.service.OtpService - OTP sent via email to: shashi.connect.1993@gmail.com
+2025-08-06 20:30:38.285 [http-nio-8080-exec-6] INFO  com.auth.system.service.AuthService - Login successful, OTP sent for username: shashi
+2025-08-06 20:30:38.294 [http-nio-8080-exec-6] INFO  com.auth.system.controller.AuthController - Login successful for username: shashi
+2025-08-06 20:30:49.361 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - Received OTP verification request for username: shashi
+2025-08-06 20:30:49.361 [http-nio-8080-exec-5] INFO  com.auth.system.service.AuthService - Starting OTP verification for username: shashi
+2025-08-06 20:30:49.362 [http-nio-8080-exec-5] INFO  com.auth.system.service.OtpService - Verifying OTP for username: shashi
+2025-08-06 20:30:49.374 [http-nio-8080-exec-5] INFO  com.auth.system.service.OtpService - OTP verification successful for username: shashi
+2025-08-06 20:30:49.382 [http-nio-8080-exec-5] INFO  com.auth.system.service.AuthService - OTP verification successful, JWT token generated for username: shashi
+2025-08-06 20:30:49.390 [http-nio-8080-exec-5] INFO  com.auth.system.controller.AuthController - OTP verification successful for username: shashi
+2025-08-06 20:32:24.435 [SpringApplicationShutdownHook] INFO  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-06 20:32:24.438 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-08-06 20:32:24.456 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
